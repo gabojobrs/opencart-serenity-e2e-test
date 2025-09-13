@@ -1,0 +1,18 @@
+CONCLUSIONES - PRUEBA FUNCIONAL AUTOMATIZADA EN SERENITY BDD
+
+1. La automatización del flujo de compra en OpenCart permitió validar el correcto funcionamiento del proceso de checkout para usuarios invitados.
+
+2. Serenity BDD resultó muy útil para organizar el código utilizando el patrón Page Object, facilitando la reutilización de componentes como formularios, botones y validaciones.
+
+3. WebDriverManager ayudó a gestionar automáticamente la versión del driver de Chrome, eliminando problemas de compatibilidad.
+
+4. Durante la automatización se identificaron algunos puntos críticos:
+   - El formulario de checkout no siempre carga de forma consistente; se implementaron waits implícitos/dinámicos para asegurar estabilidad.
+   - Fue necesario validar visualmente algunos elementos que no estaban disponibles inmediatamente.
+
+5. Se generaron reportes en Serenity que permiten visualizar fácilmente el flujo paso a paso, lo cual es ideal para revisión de terceros.
+
+6. Se cumplieron todos los requerimientos solicitados:
+   - Agregar productos al carrito
+   - Checkout como invitado
+   - Confirmación final del pedido
